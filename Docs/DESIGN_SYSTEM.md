@@ -1,0 +1,2 @@
+# Design system
+Concept: Intelligence Meets Engineering. Graphite #09090b, surface #141418, border #27272a, text #f4f4f5, muted #a1a1aa, accent #60a5fa. System sans and monospace fonts, editorial type scale, 1280px max width, subtle borders, responsive bento grid, original SVG monogram and conceptual network. No stock images or fabricated product screenshots. Reduced motion supported. English and Spanish use identical components.

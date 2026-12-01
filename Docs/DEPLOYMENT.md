@@ -1,0 +1,2 @@
+# Deployment
+Static source at repository root. Enable GitHub Pages from main / (root) after reviewing and committing. Default project URL assumed: https://diegosh26.github.io/DiegoSh26/. If custom domain or different publishing path is used, update canonical, hreflang, OG, sitemap, robots and 404 paths. Profile README is shown by GitHub because repository name matches account. No secrets or build required. Current role dates, email and LinkedIn are not independently confirmed; review before adding.
