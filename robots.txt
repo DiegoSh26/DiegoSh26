@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://diegosh26.github.io/DiegoSh26/sitemap.xml

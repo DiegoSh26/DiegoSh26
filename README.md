@@ -1,58 +1,29 @@
 # Diego Shomar
 
-**Chief Technology Officer · Software Architect · AI & Digital Transformation**  
-Mexico City, Mexico
+**Technology leadership · Software architecture · AI & digital transformation**
 
-> Building technology that connects intelligence, business and human creativity.
+Mexico City, Mexico · [English portfolio](https://diegosh26.github.io/DiegoSh26/) · [Portafolio en español](https://diegosh26.github.io/DiegoSh26/es/)
 
-I am a technology leader and Full Stack Developer focused on designing and implementing digital solutions that connect software architecture, artificial intelligence, infrastructure and business strategy.
+I build digital solutions connecting engineering, infrastructure and business strategy. My experience includes CTO responsibilities at BinkBe, international digital communities and business process automation.
 
-As CTO at BinkBe, I have worked on developing the platform from the ground up, its VPS infrastructure and the integration of AI-driven solutions for business networking.
+Construyo soluciones digitales que conectan ingeniería, infraestructura y estrategia de negocio. Mi trayectoria incluye responsabilidades como CTO en BinkBe, comunidades digitales internacionales y automatización empresarial.
 
-## Areas of focus
+| Selected work / Proyectos | Contribution / Aportación |
+|---|---|
+| BinkBe | AI agents, platform architecture, VPS infrastructure / IA, arquitectura e infraestructura |
+| Alumni México-Francia | International member and event platform / Plataforma internacional de miembros y eventos |
+| Helyx Affaires | Quality control and automation / Control de calidad y automatización |
+| Koli Amaranto | E-commerce, inventory and logistics / Comercio electrónico, inventario y logística |
+| Lavi Studio | Digital reservations, sales and payments / Reservas, ventas y cobros digitales |
 
-- Technology leadership and strategy
-- Software architecture and product engineering
-- Artificial intelligence and workflow automation
-- Infrastructure and application deployment
-- Digital transformation and business systems
-- Human-centered product design
+PHP · Python · JavaScript · SQL · MySQL · MariaDB · n8n · VPS · Cloudflare Tunnel · Figma
 
-## Selected work
+## Run locally / Ejecución local
 
-- **BinkBe** — CTO-led platform development, infrastructure and AI-enabled business networking. Organic growth is reported at 132 active users since March 2026.
-- **Asociación Alumni México-Francia A.C.** — Dynamic member and event platform, administrative tools and digital community development.
-- **Helyx Affaires S.C.** — Internal business systems, relational databases and process automation.
-- **Koli Amaranto Artesanal** — E-commerce, inventory digitization and operational management.
-- **Lavi Studio** — Digital platform for reservations, products and commercial payments.
+`python3 -m http.server 8000` — open http://localhost:8000.
 
-## Technology ecosystem
+## Publish / Publicar
 
-**Engineering:** PHP · Python · JavaScript · HTML · CSS · SQL  
-**AI & automation:** AI agents · AI implementation · Workflow automation · n8n  
-**Infrastructure:** VPS infrastructure · Cloudflare Tunnel · Server management · Deployment  
-**Data:** MySQL · MariaDB · Relational database design  
-**Product design:** Figma · Adobe Photoshop · Adobe Illustrator · UI/UX design  
-**Tools & CMS:** Visual Studio Code · Git · GitHub · WordPress
+GitHub repository Settings → Pages → Deploy from a branch → main → / (root). The links above assume the default project URL and will work once Pages is enabled. No build or backend required.
 
-## Engineering philosophy
-
-Solve the problem before choosing the technology. Design for appropriate scalability, build secure and maintainable systems, and connect technology decisions with measurable business outcomes.
-
-## Beyond technology
-
-My background in classical music and humanities contributes creativity, analytical thinking and a human-centered perspective to engineering and technology leadership. It also informs cultural projects including the composition **“Deseos de Francia”** and visual identity work for **Miradas Cruzadas**.
-
-## Education
-
-- Google — Professional Certificate in Artificial Intelligence *(in progress)*
-- UMOV Academy Universidad — Computer Systems Engineering *(in progress, 2024–present)*
-- Universidad Católica Lumen Gentium — Bachelor's Degree in Music *(2015–2019)*
-- Universidad Anáhuac — Classical Humanities *(2014–2015)*
-
-## Contact
-
-- Email: [diego@binkbe.com](mailto:diego@binkbe.com)
-- GitHub: [@DiegoSh26](https://github.com/DiegoSh26)
-
-*Mexico City, Mexico.*
+See `AGENTS.md` and `docs/` before editing.
